@@ -1,4 +1,6 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+4,False,11/8J,2.375,CompletedRace,932839,1079,Kempton (AW),11/30/2026 17:15:00,7966349,Maneuver,0.39838198,0
+2,False,11/4F,3.75,CompletedRace,932617,44,Plumpton,11/30/2026 14:50:00,6812144,Walk In The West IRE,0.28351605,0
 2,False,6/5F,2.2,CompletedRace,931698,15,Doncaster,11/28/2026 11:33:00,4303291,Paddy De Pole IRE,0.30375165,0.72
 4,False,15/8,2.875,CompletedRace,931697,15,Doncaster,11/28/2026 12:43:00,4497048,Palamon IRE,0.61595625,5
 1,True,15/8F,2.875,CompletedRace,931701,15,Doncaster,11/28/2026 13:48:00,7263137,Leaumec De Mee FR,0.3165741,0
