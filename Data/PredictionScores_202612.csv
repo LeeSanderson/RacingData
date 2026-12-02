@@ -1,0 +1,6 @@
+FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+2,False,6/1,7,CompletedRace,932846,1079,Kempton (AW),12/01/2026 16:30:00,9814485,Sayidah Iffraaj IRE,0.33039424,0
+1,True,6/5F,2.2,CompletedRace,932849,1079,Kempton (AW),12/01/2026 17:00:00,3101931,Split Elevens,0.26967996,0
+1,True,EvensF,2,CompletedRace,932845,1079,Kempton (AW),12/01/2026 17:30:00,5929115,Um Wadi IRE,0.31925783,0
+1,True,2/1F,3,CompletedRace,932625,57,Sedgefield,12/01/2026 13:30:00,7534481,Alidam FR,0.22955775,0
+1,True,11/10F,2.1,CompletedRace,932630,61,Southwell,12/01/2026 14:50:00,58956208,Delta Blues Belle IRE,0.27136448,0
