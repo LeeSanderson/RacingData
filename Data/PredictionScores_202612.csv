@@ -1,4 +1,9 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,5/6F,1.8333333333333335,CompletedRace,932642,10,Catterick,12/02/2026 13:20:00,8268308,Our Peggy IRE,0.36954123,0
+0,False,15/8F,2.875,Fell,932643,10,Catterick,12/02/2026 13:50:00,4725838,Yes Day IRE,0.37740222,5
+1,True,9/4,3.25,CompletedRace,932644,10,Catterick,12/02/2026 14:50:00,7525299,Ade Boy IRE,0.33905634,5
+1,True,11/8F,2.375,CompletedRace,932638,23,Haydock,12/02/2026 12:05:00,6763636,So You Know IRE,0.2991613,0
+2,False,2/1J,3,CompletedRace,932875,394,Southwell (AW),12/02/2026 15:30:00,9300271,Kaito,0.25999838,0
 2,False,6/1,7,CompletedRace,932846,1079,Kempton (AW),12/01/2026 16:30:00,9814485,Sayidah Iffraaj IRE,0.33039424,0
 1,True,6/5F,2.2,CompletedRace,932849,1079,Kempton (AW),12/01/2026 17:00:00,3101931,Split Elevens,0.26967996,0
 1,True,EvensF,2,CompletedRace,932845,1079,Kempton (AW),12/01/2026 17:30:00,5929115,Um Wadi IRE,0.31925783,0
