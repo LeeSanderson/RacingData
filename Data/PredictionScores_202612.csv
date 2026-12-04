@@ -1,4 +1,14 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,11/10F,2.1,CompletedRace,932898,1083,Chelmsford (AW),12/03/2026 19:45:00,7896151,Bear Right IRE,0.34250715,4.78
+1,True,1/10F,1.1,CompletedRace,932655,30,Leicester,12/03/2026 12:14:00,7529869,Fortis Et Liber,0.45611113,0
+1,True,Evs,2,CompletedRace,932649,30,Leicester,12/03/2026 13:24:00,9125064,Thatsnotmyname,0.47768733,5
+5,False,4/1,5,CompletedRace,932652,30,Leicester,12/03/2026 13:59:00,4257400,Aimeric,0.39399767,3.29
+2,False,11/4,3.75,CompletedRace,934460,30,Leicester,12/03/2026 14:34:00,8205606,Burning Embers IRE,0.26078692,0
+0,False,9/4F,3.25,PulledUp,932662,35,Market Rasen,12/03/2026 13:33:00,7530061,Stung By Tariffs,0.22127762,0
+2,False,11/10F,2.1,CompletedRace,932880,394,Southwell (AW),12/03/2026 17:30:00,8179380,Brave Leader,0.25893846,0
+2,False,8/15F,1.5333333333333332,CompletedRace,932878,394,Southwell (AW),12/03/2026 19:30:00,9777156,Noozhaa,0.47219637,0
+1,True,3/1,4,CompletedRace,932664,90,Wincanton,12/03/2026 12:32:00,8530121,Roxy Russet,0.36654428,0
+3,False,11/4,3.75,CompletedRace,932667,90,Wincanton,12/03/2026 14:17:00,7298702,Religous Cross,0.34271732,5
 1,True,5/6F,1.8333333333333335,CompletedRace,932642,10,Catterick,12/02/2026 13:20:00,8268308,Our Peggy IRE,0.36954123,0
 0,False,15/8F,2.875,Fell,932643,10,Catterick,12/02/2026 13:50:00,4725838,Yes Day IRE,0.37740222,5
 1,True,9/4,3.25,CompletedRace,932644,10,Catterick,12/02/2026 14:50:00,7525299,Ade Boy IRE,0.33905634,5
