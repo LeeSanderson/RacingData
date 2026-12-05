@@ -1,4 +1,9 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+4,False,5/4F,2.25,CompletedRace,934568,1138,Dundalk (AW),12/04/2026 20:30:00,5751516,Aeronautic,0.3471998,4.47
+2,False,9/4F,3.25,CompletedRace,932673,14,Exeter,12/04/2026 15:01:00,4117792,Safe Destination,0.28653434,0
+1,True,8/11F,1.7272727272727273,CompletedRace,932904,1353,Newcastle (AW),12/04/2026 16:15:00,9290865,Yimmna FR,0.33991012,0
+3,False,9/2,5.5,CompletedRace,932684,54,Sandown,12/04/2026 13:40:00,7238131,Smokehouse IRE,0.32531413,2.12
+2,False,6/5F,2.2,CompletedRace,932685,54,Sandown,12/04/2026 14:15:00,6921054,Johnny's Jury IRE,0.39388877,0
 1,True,11/10F,2.1,CompletedRace,932898,1083,Chelmsford (AW),12/03/2026 19:45:00,7896151,Bear Right IRE,0.34250715,4.78
 1,True,1/10F,1.1,CompletedRace,932655,30,Leicester,12/03/2026 12:14:00,7529869,Fortis Et Liber,0.45611113,0
 1,True,Evs,2,CompletedRace,932649,30,Leicester,12/03/2026 13:24:00,9125064,Thatsnotmyname,0.47768733,5
