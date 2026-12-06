@@ -1,4 +1,10 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,5/2F,3.5,CompletedRace,932702,12,Chepstow,12/05/2026 12:06:00,4969963,Diamond Ri IRE,0.25066653,0
+3,False,8/11F,1.7272727272727273,CompletedRace,934638,193,Navan,12/05/2026 13:20:00,7334488,With Nolimit FR,0.418926,0
+7,False,14/1,15,CompletedRace,932693,54,Sandown,12/05/2026 12:00:00,8268313,Cowboy Casanova IRE,0.28984636,4.38
+2,False,4/1,5,CompletedRace,932709,87,Wetherby,12/05/2026 12:18:00,8362111,Jessmarvel FR,0.3536813,1.72
+4,False,9/2,5.5,CompletedRace,932712,87,Wetherby,12/05/2026 12:50:00,4998719,Pescatorius IRE,0.2483722,0.63
+2,False,5/2,3.5,CompletedRace,932708,87,Wetherby,12/05/2026 13:25:00,3787100,Samuel Spade GER,0.22811323,0
 4,False,5/4F,2.25,CompletedRace,934568,1138,Dundalk (AW),12/04/2026 20:30:00,5751516,Aeronautic,0.3471998,4.47
 2,False,9/4F,3.25,CompletedRace,932673,14,Exeter,12/04/2026 15:01:00,4117792,Safe Destination,0.28653434,0
 1,True,8/11F,1.7272727272727273,CompletedRace,932904,1353,Newcastle (AW),12/04/2026 16:15:00,9290865,Yimmna FR,0.33991012,0
