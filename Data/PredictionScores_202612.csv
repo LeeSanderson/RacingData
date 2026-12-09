@@ -1,4 +1,6 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+4,False,13/2,7.5,CompletedRace,935138,195,Punchestown,12/08/2026 11:30:00,7298724,Bokamsin FR,0.27441853,5
+1,True,11/2,6.5,CompletedRace,932943,394,Southwell (AW),12/08/2026 15:05:00,8945018,The Anthony Gover,0.27551687,1.74
 1,True,EvensF,2,CompletedRace,932921,393,Lingfield (AW),12/07/2026 11:37:00,7870271,Fahidi IRE,0.29933318,0
 0,False,SP,,NonRunner,934645,596,Cork,12/06/2026 13:55:00,6604803,Torpille Dagrostis FR,0.30601025,5
 3,False,5/2F,3.5,CompletedRace,932723,27,Kelso,12/06/2026 14:45:00,6979142,Kado Sacree FR,0.33946759,3.34
