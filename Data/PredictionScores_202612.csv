@@ -1,4 +1,10 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+0,False,8/15F,1.5333333333333332,Fell,932788,11,Cheltenham,12/11/2026 12:40:00,6425001,Bossman Jack,0.40749848,0
+2,False,3/1,4,CompletedRace,932790,11,Cheltenham,12/11/2026 13:15:00,8299929,Made In Reugny FR,0.40049577,0
+1,True,11/4,3.75,CompletedRace,932801,15,Doncaster,12/11/2026 12:50:00,5472174,Admiral Stewart IRE,0.28505796,0
+2,False,5/6F,1.8333333333333335,CompletedRace,932799,15,Doncaster,12/11/2026 14:00:00,8236376,Hillberry Hill IRE,0.26310056,0
+3,False,11/2,6.5,CompletedRace,932804,15,Doncaster,12/11/2026 15:10:00,6649596,Crystal Spring IRE,0.23282933,1.64
+2,False,9/2,5.5,CompletedRace,932975,394,Southwell (AW),12/11/2026 17:30:00,3525167,Charging Thunder,0.22406419,0
 5,False,11/4,3.75,CompletedRace,932965,1083,Chelmsford (AW),12/10/2026 20:00:00,6130358,Asuka,0.41400316,0
 1,True,4/7F,1.5714285714285714,CompletedRace,932758,37,Newcastle,12/10/2026 13:45:00,6829587,Carlenrig IRE,0.3474067,0
 6,False,11/1,12,CompletedRace,935162,73,Taunton,12/10/2026 15:05:00,7200343,Rhythm Of Life FR,0.24046335,4.52
