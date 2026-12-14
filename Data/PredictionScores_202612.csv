@@ -1,4 +1,6 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,3/1,4,CompletedRace,933681,90,Wincanton,12/13/2026 14:26:00,5048225,Courageous Strike,0.27313632,0
+1,True,11/8F,2.375,CompletedRace,935190,90,Wincanton,12/13/2026 15:36:00,7556703,Dublinofficecallin,0.25545102,0
 1,True,15/8,2.875,CompletedRace,932794,11,Cheltenham,12/12/2026 14:25:00,3466246,Sans Bruit FR,0.3647703,1.53
 0,False,11/8F,2.375,Fell,932793,11,Cheltenham,12/12/2026 15:00:00,7082568,Hitintheheadlines IRE,0.32334182,0
 3,False,15/8F,2.875,CompletedRace,935311,182,Fairyhouse,12/12/2026 12:00:00,7204736,Port Authority,0.2911771,2.7
