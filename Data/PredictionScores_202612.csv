@@ -1,4 +1,13 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,2/1J,3,CompletedRace,933842,393,Lingfield (AW),12/14/2026 12:12:00,9678416,Cloak Of Power IRE,0.4028752,1.58
+6,False,4/5F,1.8,CompletedRace,933839,393,Lingfield (AW),12/14/2026 13:12:00,7856887,Port Of London IRE,0.4115191,0
+2,False,5/1,6,CompletedRace,933662,44,Plumpton,12/14/2026 13:00:00,5472229,Jubilant FR,0.29470623,3.06
+3,False,11/10F,2.1,CompletedRace,933665,44,Plumpton,12/14/2026 14:00:00,8651593,Killarney FR,0.23785448,0
+1,True,6/5F,2.2,CompletedRace,933666,44,Plumpton,12/14/2026 14:30:00,9308803,Zeus Forlonge FR,0.3480142,0
+1,True,4/5F,1.8,CompletedRace,933668,44,Plumpton,12/14/2026 15:00:00,5845635,Imperial Trooper IRE,0.57486606,0
+2,False,13/2,7.5,CompletedRace,933852,513,Wolverhampton (AW),12/14/2026 16:30:00,6143215,Handle With Care,0.2986075,4.9
+3,False,2/1F,3,CompletedRace,933849,513,Wolverhampton (AW),12/14/2026 19:30:00,5929115,Um Wadi IRE,0.25225505,0
+3,False,5/2,3.5,CompletedRace,933851,513,Wolverhampton (AW),12/14/2026 20:00:00,7926367,Deep Sleep,0.3016285,0
 1,True,3/1,4,CompletedRace,933681,90,Wincanton,12/13/2026 14:26:00,5048225,Courageous Strike,0.27313632,0
 1,True,11/8F,2.375,CompletedRace,935190,90,Wincanton,12/13/2026 15:36:00,7556703,Dublinofficecallin,0.25545102,0
 1,True,15/8,2.875,CompletedRace,932794,11,Cheltenham,12/12/2026 14:25:00,3466246,Sans Bruit FR,0.3647703,1.53
