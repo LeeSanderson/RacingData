@@ -1,4 +1,8 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+3,False,5/4F,2.25,CompletedRace,933865,1079,Kempton (AW),12/16/2026 17:15:00,9258993,Danseuse IRE,0.4769656,0
+2,False,14/1,15,CompletedRace,933863,1079,Kempton (AW),12/16/2026 18:15:00,9212587,Steamroller FR,0.3742955,5
+2,False,5/2F,3.5,CompletedRace,935537,1079,Kempton (AW),12/16/2026 19:15:00,7436341,Comic Hero IRE,0.25637788,0
+1,True,EvensF,2,CompletedRace,933874,394,Southwell (AW),12/16/2026 15:40:00,7789374,Asian Journey IRE,0.31384027,0
 1,True,2/1J,3,CompletedRace,933842,393,Lingfield (AW),12/14/2026 12:12:00,9678416,Cloak Of Power IRE,0.4028752,1.58
 6,False,4/5F,1.8,CompletedRace,933839,393,Lingfield (AW),12/14/2026 13:12:00,7856887,Port Of London IRE,0.4115191,0
 2,False,5/1,6,CompletedRace,933662,44,Plumpton,12/14/2026 13:00:00,5472229,Jubilant FR,0.29470623,3.06
