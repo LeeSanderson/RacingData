@@ -1,4 +1,12 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+2,False,4/11F,1.3636363636363638,CompletedRace,933670,10,Catterick,12/17/2026 12:34:00,8340042,Central Command IRE,0.33004072,0
+3,False,6/4J,2.5,CompletedRace,933669,10,Catterick,12/17/2026 13:04:00,7529869,Fortis Et Liber,0.37297693,0.5
+3,False,9/2,5.5,CompletedRace,933674,10,Catterick,12/17/2026 14:04:00,5793407,Riviera Walk IRE,0.2177973,2.43
+2,False,7/4F,2.75,CompletedRace,933672,10,Catterick,12/17/2026 14:34:00,7390842,Hans Lippershey,0.30469176,0
+4,False,7/4,2.75,CompletedRace,933883,1083,Chelmsford (AW),12/17/2026 20:30:00,8031348,Exotic Baby,0.22337988,0
+2,False,100/30,4.333333333333334,CompletedRace,933701,14,Exeter,12/17/2026 15:15:00,6429628,Made U Blush,0.2513708,2.58
+2,False,85/40,3.125,CompletedRace,933892,393,Lingfield (AW),12/17/2026 12:40:00,8688487,Yellow Mission IRE,0.2654675,0
+5,False,5/2,3.5,CompletedRace,933891,393,Lingfield (AW),12/17/2026 14:10:00,7020516,Credit Forgedd It IRE,0.2884728,0
 3,False,5/4F,2.25,CompletedRace,933865,1079,Kempton (AW),12/16/2026 17:15:00,9258993,Danseuse IRE,0.4769656,0
 2,False,14/1,15,CompletedRace,933863,1079,Kempton (AW),12/16/2026 18:15:00,9212587,Steamroller FR,0.3742955,5
 2,False,5/2F,3.5,CompletedRace,935537,1079,Kempton (AW),12/16/2026 19:15:00,7436341,Comic Hero IRE,0.25637788,0
