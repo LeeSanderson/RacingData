@@ -1,4 +1,11 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,13/8F,2.625,CompletedRace,933721,2,Ascot,12/18/2026 13:45:00,6613692,Cinquenta FR,0.46813136,0.58
+0,False,SP,,NonRunner,933906,1353,Newcastle (AW),12/18/2026 15:55:00,8940441,Keogie IRE,0.22092865,0
+4,False,6/1,7,CompletedRace,933908,1353,Newcastle (AW),12/18/2026 16:30:00,9613730,Eagle Storm,0.35857785,3.69
+6,False,6/1,7,CompletedRace,933899,394,Southwell (AW),12/18/2026 13:58:00,8245523,Moonlit Surf,0.26814702,0
+6,False,5/2F,3.5,CompletedRace,933898,394,Southwell (AW),12/18/2026 16:40:00,6456208,Mini Mac IRE,0.23903142,0
+5,False,8/1,9,CompletedRace,933896,394,Southwell (AW),12/18/2026 17:10:00,5301550,Brosna Town IRE,0.2993411,5
+0,False,6/1,7,Fell,935586,84,Uttoxeter,12/18/2026 12:35:00,5375979,Park Princess IRE,0.26787645,0.53
 2,False,4/11F,1.3636363636363638,CompletedRace,933670,10,Catterick,12/17/2026 12:34:00,8340042,Central Command IRE,0.33004072,0
 3,False,6/4J,2.5,CompletedRace,933669,10,Catterick,12/17/2026 13:04:00,7529869,Fortis Et Liber,0.37297693,0.5
 3,False,9/2,5.5,CompletedRace,933674,10,Catterick,12/17/2026 14:04:00,5793407,Riviera Walk IRE,0.2177973,2.43
