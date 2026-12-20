@@ -1,4 +1,7 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+0,False,SP,,NonRunner,933725,2,Ascot,12/19/2026 13:45:00,58956214,Sober Glory IRE,0.22608073,0
+2,False,5/2,3.5,CompletedRace,933729,23,Haydock,12/19/2026 14:00:00,8079914,Lune Brillante IRE,0.22464955,0
+3,False,13/2,7.5,CompletedRace,935607,198,Thurles,12/19/2026 12:42:00,10115645,Mahollia FR,0.24768004,0
 1,True,13/8F,2.625,CompletedRace,933721,2,Ascot,12/18/2026 13:45:00,6613692,Cinquenta FR,0.46813136,0.58
 0,False,SP,,NonRunner,933906,1353,Newcastle (AW),12/18/2026 15:55:00,8940441,Keogie IRE,0.22092865,0
 4,False,6/1,7,CompletedRace,933908,1353,Newcastle (AW),12/18/2026 16:30:00,9613730,Eagle Storm,0.35857785,3.69
