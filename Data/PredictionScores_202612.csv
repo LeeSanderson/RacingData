@@ -1,4 +1,8 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+4,False,10/1,11,CompletedRace,933745,18,Fakenham,12/20/2026 12:15:00,7538891,Alibey,0.29204193,1.23
+2,False,7/4F,2.75,CompletedRace,933747,18,Fakenham,12/20/2026 12:45:00,6388819,Zaraquelle FR,0.30322045,2.03
+0,False,SP,,NonRunner,933746,18,Fakenham,12/20/2026 15:15:00,58956410,Dartmouth Rose,0.21915965,5
+2,False,5/2,3.5,CompletedRace,933928,393,Lingfield (AW),12/20/2026 15:03:00,5248398,Duke's Command,0.29309386,1.61
 0,False,SP,,NonRunner,933725,2,Ascot,12/19/2026 13:45:00,58956214,Sober Glory IRE,0.22608073,0
 2,False,5/2,3.5,CompletedRace,933729,23,Haydock,12/19/2026 14:00:00,8079914,Lune Brillante IRE,0.22464955,0
 3,False,13/2,7.5,CompletedRace,935607,198,Thurles,12/19/2026 12:42:00,10115645,Mahollia FR,0.24768004,0
