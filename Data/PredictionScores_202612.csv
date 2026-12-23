@@ -1,4 +1,9 @@
 FinishingPosition,Won,FractionalOdds,DecimalOdds,ResultStatus,RaceId,CourseId,CourseName,Off,HorseId,HorseName,WinProbability,Stake
+1,True,2/1C,3,CompletedRace,933776,57,Sedgefield,12/22/2026 12:15:00,9198385,Mysterland FR,0.3693673,1.8
+1,True,8/11F,1.7272727272727273,CompletedRace,933775,57,Sedgefield,12/22/2026 12:45:00,8423315,Junior Minister IRE,0.45124438,4.73
+0,False,4/1,5,PulledUp,933777,57,Sedgefield,12/22/2026 13:15:00,7169845,Lewisham Grove IRE,0.21982831,2.83
+1,True,1/2F,1.5,CompletedRace,933778,57,Sedgefield,12/22/2026 14:15:00,8481029,Yourcardismarked IRE,0.34653085,0
+2,False,15/2,8.5,CompletedRace,933947,513,Wolverhampton (AW),12/22/2026 19:30:00,5325178,Giorgio M IRE,0.38289648,4.15
 3,False,28/1,29,CompletedRace,933751,26,Huntingdon,12/21/2026 14:20:00,7355922,Rose Warrior,0.3199215,3.61
 4,False,7/2,4.5,CompletedRace,933759,16,Musselburgh,12/21/2026 13:40:00,6763616,U S Marshall IRE,0.23108156,2.61
 0,False,11/4,3.75,PulledUp,933762,73,Taunton,12/21/2026 13:30:00,5047967,Realta Liath IRE,0.3349645,0.99
